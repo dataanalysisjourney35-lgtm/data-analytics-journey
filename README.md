@@ -1,3 +1,1 @@
-Problem statement
-CF rules applied (list)
-Key insight (kaunsa store worst performer hai?)
+Day 6 — Completed SUMIFS + XLOOKUP + INDEX-MATCH integration. Built dynamic regional performance summary using Superstore dataset
